@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khedapati Traders | Dairy Machinery Indore</title>
+<meta name="description" content="Khedapati Traders, Indore - Dairy machinery, bulk milk coolers, cream separators, lab equipment and dairy accessories.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#24332c;background:#f7faf8}
+header{background:#103c2e;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+header h2{margin:0;color:#a9e6b9}
+av a{color:white;text-decoration:none;margin:8px;font-size:14px}
+.hero{background:linear-gradient(110deg,#103c2e,#247a52);color:white;padding:75px 8%;text-align:center}
+.hero h1{font-size:42px;margin:0 0 15px}
+.hero p{font-size:18px;line-height:1.6}
+.btn{display:inline-block;background:#f3bd43;color:#172b20;padding:14px 24px;border-radius:7px;text-decoration:none;font-weight:bold;margin:8px}
+section{padding:55px 7%}
+h2.section-title{text-align:center;color:#17543b;font-size:30px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:30px}
+.card{background:white;padding:23px;border-radius:12px;box-shadow:0 3px 14px #00000010;border:1px solid #e5eee8}
+.card h3{color:#17543b;margin-top:0}
+.card p{color:#64746a;line-height:1.5}
+.about{background:#eaf4ed;text-align:center;line-height:1.8}
+.contact{background:#103c2e;color:white;text-align:center}
+.contact h2{color:#a9e6b9}
+.contact p{line-height:1.8}
+footer{background:#09271e;color:white;text-align:center;padding:20px;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+<h2>KHEDAPATI TRADERS</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#products">Products</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<div class="hero" id="home">
+<h1>KHEDAPATI TRADERS</h1>
+<h2>Dairy Machinery &amp; Equipment</h2>
+<p>Your Trusted Partner for Complete Dairy Machinery Solutions.</p>
+<p>Quality Products | Best Support | Reliable Service</p>
+<a class="btn" href="#products">Explore Products</a>
+<a class="btn" href="https://wa.me/918770079941">WhatsApp Us</a>
+</div>
+<section id="products">
+<h2 class="section-title">Our Products</h2>
+<p style="text-align:center">Complete range of dairy machinery and accessories.</p>
+<div class="products" id="productList"></div>
+</section>
+<section class="about" id="about">
+<h2 class="section-title">About Khedapati Traders</h2>
+<p>
+Khedapati Traders is a dairy machinery and equipment supplier
+based in Palda Udyog Nagar, Indore, Madhya Pradesh.
+We offer a wide range of dairy machinery, testing equipment,
+laboratory products and dairy accessories.
+Our goal is to provide quality products and reliable customer support.
+</p>
+</section>
+<section id="contact" class="contact">
+<h2>Contact Khedapati Traders</h2>
+<h3>Call / WhatsApp: 8770079941</h3>
+<p>
+Shop No. 01, In Front of Choti Lakhani,<br>
+Palda Udyog Nagar, Indore,<br>
+Madhya Pradesh - 452001
+</p>
+<a class="btn" href="tel:8770079941">Call Now</a>
+<a class="btn" href="https://wa.me/918770079941?text=Hello%20Khedapati%20Traders%2C%20I%20want%20to%20know%20about%20your%20dairy%20machinery.">Send Enquiry on WhatsApp</a>
+</section>
+<footer>
+&copy; 2026 Khedapati Traders. All Rights Reserved.
+<br>Dairy Machinery &amp; Equipment Supplier - Indore
+</footer>
+<script>
+const products = [
+"Bulk Milk Cooler","Cream Separator","Fat Machine",
+"Lab Chemicals","Gerber Machine","Weighing Machine",
+"Aluminium Can","Plastic Can","SS Can",
+"All Types of Brushes","Nylon Filter","Dairy Stands",
+"Stirrer","BR Machine","Thermometer",
+"Ultrasonic Machine","Hose Pipe"
+];
+document.getElementById("productList").innerHTML =
+products.map(p => `
+<div class="card">
+<h3>${p}</h3>
+<p>Available at Khedapati Traders, Indore.</p>
+<a class="btn" href="https://wa.me/918770079941?text=${encodeURIComponent("Hello, I am interested in " + p + ". Please share details and price.")}">Enquire Now</a>
+</div>
+`).join("");
+</script>
+</body>
+</html>
